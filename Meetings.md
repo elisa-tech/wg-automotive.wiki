@@ -1,0 +1,19 @@
+# Meetings
+
+This page indexes Automotive Working Group meeting notes. Add the newest meeting first.
+
+## Upcoming and Recent
+
+| Date | Page | Purpose | Status |
+| --- | --- | --- | --- |
+| 2026-07-24 | TBD | TBD | Scheduled |
+| 2026-07-10 | TBD | TBD | Scheduled |
+| 2026-06-26 | [Meeting Notes 2026-06-26](Meeting-Notes-2026-06-26) | Automotive WG Restarted | Scheduled |
+
+## Template
+
+Use [Meeting Notes Template](Meeting-Notes-Template) when creating new meeting notes.
+
+## Naming
+
+Meeting pages should be named `Meeting-Notes-YYYY-MM-DD`.
