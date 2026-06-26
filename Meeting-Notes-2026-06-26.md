@@ -29,7 +29,7 @@ Instead, most Linux remains QM, while specific safety mechanisms, monitors, and 
 - Gabriele Paoloni
 - Harunobu Kurokawa
 - Igor Stoppa
-- Michal Szczepankiewicz
+- Michal Szczepankiewicz (left meeting early)
 - Rob Woolley
 - Sanif IN
 - Teemu Canonical
