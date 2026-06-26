@@ -38,24 +38,35 @@ Instead, most Linux remains QM, while specific safety mechanisms, monitors, and 
 
 ## Notes
 
-- TBD
+- Safe Linux at ASIL B -- general agreement it's achievable via ISO/PAS 8926 (treating Linux as a pre-existing software element), which relaxes traceability/coverage requirements (no longer expected to show that all of Linux was developed under ISO 26262-6 with full lifecycle traceability).
+- Telltale monitor was selected for the working exercise -- a userspace watchdog-petting monitor was analyzed as a reference use case.
+  - The group identified   the core problem: the monitor is vulnerable to the same kernel interference it's meant to detect -- a fundamental issue in monolithic kernels.
+  - Safety Requirements Identified:
+    - Kernel must **not interfere with watchdog hardware registers** after initialization.
+    - **Integrity of the application's address space** must be guaranteed -- a kernel corruption could cause the monitor to miss a "not OK" message and continue petting the watchdog incorrectly.
+    - **Timing** must be respected -- even a single extra pet cycle may exceed the allowed fault detection time.
+- Q&A Igor Stoppa (NVIDIA) isolation approach (from London workshop)
+  - Q: Gabriele asked to see protection zones within Linux. A: Code not yet public but interference models being shared; talks submitted to Linux Security/Plumbers conferences.
+  - Upstream strategy -- long-term goal is upstream acceptance; current implementation can be reworked; gaining users first (Android model) may be faster than canonical upstream path.
 
 ## Decisions
 
 | ID | Decision | Rationale | Follow-up |
 | --- | --- | --- | --- |
-| TBD | TBD | TBD | TBD |
+| – | – | – | – |
 
 ## Action Items
 
 | ID | Action | Owner | Due | Status |
 | --- | --- | --- | --- | --- |
-| TBD | TBD | TBD | TBD | Open |
+| 1. | Re-analyze the monitor work in the scope of Igor's London presentation | Sathishkumar | – | Open |
+| 2. | Prepare safety requirements for next meeting | Anton | July 10 | Open |
+| 3. | Propose a use case for Alessandro's LFSCS WG | Anton | July 10 | Open |
 
 ## Links
 
-- TBD
+–none–
 
 ## Next Meeting
 
-- TBD
+- July 10, 2026
