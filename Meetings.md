@@ -8,7 +8,7 @@ This page indexes Automotive Working Group meeting notes. Add the newest meeting
 | --- | --- | --- | --- |
 | 2026-07-24 | TBD | TBD | Scheduled |
 | 2026-07-10 | TBD | TBD | Scheduled |
-| 2026-06-26 | [Meeting Notes 2026-06-26](Meeting-Notes-2026-06-26) | Automotive WG Restarted | Scheduled |
+| 2026-06-26 | [Meeting Notes 2026-06-26](Meeting-Notes-2026-06-26) | Automotive WG Restarted | Completed |
 
 ## Template
 
