@@ -22,7 +22,18 @@ Instead, most Linux remains QM, while specific safety mechanisms, monitors, and 
 
 ## Attendees
 
-- TBD
+- Anton Ivanov
+- Philipp Ahmann
+- David Hamilton
+- Alessandro Carminati
+- Gabriele Paoloni
+- Harunobu Kurokawa
+- Igor Stoppa
+- Michal Szczepankiewicz
+- Rob Wolley
+- Sanif IN
+- Teemu Canonical
+- Sathishkumar Duraisamy
 
 ## Notes
 
