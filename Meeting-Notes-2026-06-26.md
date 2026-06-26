@@ -48,6 +48,10 @@ Instead, most Linux remains QM, while specific safety mechanisms, monitors, and 
 - Q&A Igor Stoppa (NVIDIA) isolation approach (from London workshop)
   - Q: Gabriele asked to see protection zones within Linux. A: Code not yet public but interference models being shared; talks submitted to Linux Security/Plumbers conferences.
   - Upstream strategy -- long-term goal is upstream acceptance; current implementation can be reworked; gaining users first (Android model) may be faster than canonical upstream path.
+- Expectations & Wishes for the Working Group
+  - Alessandro: Vertical working groups are intended to produce use cases that feed into horizontal working groups. Request: provide at least one genuine automotive use case to validate horizontal WG work. Not urgent, but it would be very beneficial.
+  - Pilipp: Ongoing safety monitoring work (Satish's work) should find a home in this WG, particularly as it fits automotive use cases.
+  - Sathishkumar: Plans to continue the kernel monitor prototype using ring buffer / event-based approach. Acknowledged the kernel-interference problem Igor raised, agrees with the concern. Will review Igor's London workshop presentation.
 
 ## Decisions
 
@@ -59,7 +63,7 @@ Instead, most Linux remains QM, while specific safety mechanisms, monitors, and 
 
 | ID | Action | Owner | Due | Status |
 | --- | --- | --- | --- | --- |
-| 1. | Re-analyze the monitor work in the scope of Igor's London presentation | Sathishkumar | – | Open |
+| 1. | Review Igor's presentation and assess how isolation mechanisms could improve the kernel monitor | Sathishkumar | – | Open |
 | 2. | Prepare safety requirements for next meeting | Anton | July 10 | Open |
 | 3. | Propose a use case for Alessandro's LFSCS WG | Anton | July 10 | Open |
 
