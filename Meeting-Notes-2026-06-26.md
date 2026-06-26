@@ -1,7 +1,7 @@
 # Meeting Notes 2026-06-26
 
 - Date: 2026-06-26
-- Status: Scheduled
+- Status: Completed
 - Chair: [Anton Ivanov](https://github.com/antoni-nv)
 - Location/Call: [Zoom link to join](https://zoom-lfx.platform.linuxfoundation.org/meeting/93901180941?password=7c7347ef-0386-4e68-8121-829b4709ef54)
 - Related links: -
