@@ -4,7 +4,7 @@
 - Status: Completed
 - Chair: [Anton Ivanov](https://github.com/antoni-nv)
 - Location/Call: [Zoom link to join](https://zoom-lfx.platform.linuxfoundation.org/meeting/93901180941?password=7c7347ef-0386-4e68-8121-829b4709ef54)
-- Related links: [Meeting Notes 2026-06-26](Meeting-Notes-2026-06-26)
+- Linux Behind the Wheel [presentation](files/2026-07-10/Linux_Behind_the_Wheel.pdf)
 
 ## Purpose
 
