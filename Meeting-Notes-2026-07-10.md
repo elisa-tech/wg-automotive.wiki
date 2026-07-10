@@ -8,7 +8,7 @@
 
 ## Purpose
 
-Review safety requirements and follow up on action items from the 2026-06-26 Automotive Working Group meeting.
+The Automotive Working Group recently restarted. Its previous focus was **instrument cluster**; it is now shifting to **autonomous driving**, which imposes stricter and different requirements. This is a foundational discussion – no fixed agreements or proposals exist yet.
 
 ## Agenda
 
@@ -18,25 +18,40 @@ Review safety requirements and follow up on action items from the 2026-06-26 Aut
 
 ## Attendees
 
-- TBD
+- Anton Ivanov (NVIDIA) – host/presenter
+- Oscar Slotosch (Validas AG) – ISO 26262 co-author
+- David Hamilton (General Motors)
+- Jaume (Canonical)
+- Rob Woolley (Wind River Systems, Inc.)
+- Walt Miner
 
 ## Notes
 
-- TBD
+The meeting was the 2nd session of the restarted ELISA Automotive Working Group.
+
+Anton presented "Linux Behind the Wheel" – a personal (non-official NVIDIA) framework of safety requirements for Linux in autonomous vehicle contexts.
+
+### Key threads from the discussion:
+
+- Non-determinism (Oscar): Linux is inherently non-deterministic; the group agreed on a "deterministic islands / safe havens" approach – partition off critical subsystems rather than trying to make all of Linux deterministic
+- Driver qualification responsibility (Jaume): no resolution – who owns qualifying third-party drivers is an open question between the OS vendor, silicon provider, and integrator
+- Secure boot (Jaume, Anton) serves both safety and security goals; for safety, proving "what boots is what was intended" is sufficient
+- ISO 26262 3rd edition (Oscar, as a co-author): Linux will be Class 2 pre-existing software, requiring a full risk/code analysis on top of standard qualification
+- Safety monitor independence: a monitor running on a potentially faulty kernel can't be trusted – must be an explicit isolation requirement
 
 ## Decisions
 
 | ID | Decision | Rationale | Follow-up |
 | --- | --- | --- | --- |
-| TBD | TBD | TBD | TBD |
+| – | – | – | – |
 
 ## Action Items
 
 | ID | Action | Owner | Due | Status |
 | --- | --- | --- | --- | --- |
-| 1. | Review Igor's presentation and assess how isolation mechanisms could improve the kernel monitor | Sathishkumar | 2026-07-10 | Open |
-| 2. | Prepare safety requirements for next meeting | Anton | 2026-07-10 | Open |
-| 3. | Propose a use case for Alessandro's LFSCS WG | Anton | 2026-07-10 | Open |
+| 1. | Propose a use case for Alessandro's LFSCS WG | Anton | 2026-07-10 | Open |
+| 2. | Driver integration responsibility — revisit in a future meeting | All | – | Open |
+| 3. | Present NVIDIA Linux safety requirements | Anton | – | Open |
 
 ## Links
 
