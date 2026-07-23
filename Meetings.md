@@ -6,8 +6,8 @@ This page indexes Automotive Working Group meeting notes. Add the newest meeting
 
 | Date | Page | Purpose | Status |
 | --- | --- | --- | --- |
-| 2026-07-24 | TBD | TBD | Scheduled |
-| 2026-07-10 | [Meeting Notes 2026-07-10](Meeting-Notes-2026-07-10) | Requirements review | Scheduled |
+| 2026-07-24 | [Meeting Notes 2026-07-24](Meeting-Notes-2026-07-24) | Automotive Use Case Proposal for LFSCS WG | Scheduled |
+| 2026-07-10 | [Meeting Notes 2026-07-10](Meeting-Notes-2026-07-10) | Requirements review | Completed |
 | 2026-06-26 | [Meeting Notes 2026-06-26](Meeting-Notes-2026-06-26) | Automotive WG Restarted | Completed |
 
 ## Template
