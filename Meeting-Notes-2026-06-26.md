@@ -64,8 +64,8 @@ Instead, most Linux remains QM, while specific safety mechanisms, monitors, and 
 | ID | Action | Owner | Due | Status |
 | --- | --- | --- | --- | --- |
 | 1. | Review Igor's presentation and assess how isolation mechanisms could improve the kernel monitor | Sathishkumar | – | Open |
-| 2. | Prepare safety requirements for next meeting | Anton | July 10 | Open |
-| 3. | Propose a use case for Alessandro's LFSCS WG | Anton | July 10 | Open |
+| 2. | Prepare safety requirements for next meeting | Anton | July 10 | Done |
+| 3. | Propose a use case for Alessandro's LFSCS WG | Anton | July 10 | Done |
 
 ## Links
 

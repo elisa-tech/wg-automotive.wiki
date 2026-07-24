@@ -5,13 +5,12 @@ This page indexes active Automotive Working Group technical topics and project a
 ## Active
 
 | Workstream | Description | Status |
-|---|---|---|
-
-No active workstreams recorded yet.
+| --- | --- | --- |
+| [Automotive use cases for LFSCS](Meeting-Notes-2026-07-24) | Define and refine bounded automotive functions that can drive experiments in the horizontal working groups. | Prioritizing 1–3 initial use cases |
 
 ## Proposed
 
-- TBD
+- None currently.
 
 ## Completed or Paused
 

@@ -4,8 +4,8 @@ This page links to completed, paused, or superseded Automotive Working Group mat
 
 ## Archived Meetings
 
-- TBD
+- None currently.
 
 ## Archived Workstreams
 
-- TBD
+- None currently.
