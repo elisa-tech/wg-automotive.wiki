@@ -81,4 +81,4 @@ Discuss and select a use case for the **Linux Features for Safety Critical Syste
 
 ## Next Meeting
 
-- TBD
+- August 7, 2026
