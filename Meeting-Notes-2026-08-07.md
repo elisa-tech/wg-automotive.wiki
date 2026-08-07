@@ -51,6 +51,8 @@ Refine the **torque-request safety envelope** use case selected for the **Linux 
 | **Vehicle-speed plausibility and publication monitor** | A Linux safety process receives multiple speed-related signals, such as wheel speed, IMU and GNSS estimates, transmission output speed, or vehicle-bus speed. It publishes a validated vehicle-speed value and a valid/invalid status for other functions. |
 | **Safety gateway / signal firewall** | A Linux process receives CAN, Ethernet, SOME/IP, or other vehicle-network messages and decides which safety-relevant messages may pass, be transformed, or be blocked. Only valid, fresh, authenticated, rate-correct, and range-correct signals may cross between network domains. |
 
+![Torque-request safety envelope and Linux communication paths](files/2026-08-07/2026-08-07-1525.svg)
+
 ### Detail Needed to Derive Requirements
 
 Alessandro and Gabriele identified information that must be added before the Linux Features working group can determine which kernel components carry safety requirements:
