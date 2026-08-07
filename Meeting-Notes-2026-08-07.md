@@ -53,6 +53,8 @@ Refine the **torque-request safety envelope** use case selected for the **Linux 
 
 ![Torque-request safety envelope and Linux communication paths](files/2026-08-07/2026-08-07-1525.svg)
 
+_Editable source: [Excalidraw](https://excalidraw.com/#json=802DBsIYr_BBsMguSO_8l,oDn7b7sE9v4mb8AGjeYgWw)_
+
 ### Detail Needed to Derive Requirements
 
 Alessandro and Gabriele identified information that must be added before the Linux Features working group can determine which kernel components carry safety requirements:
