@@ -86,12 +86,14 @@ I/O state carrying safety data
 | --- | --- | --- | --- | --- |
 | 1 | Draft a short narrative and slides explaining the AI-output safety-envelope use case and the ECU-consolidation trend. | Anton Ivanov | Before Automotive World Japan / AGL Berlin | Open |
 | 2 | Present the Automotive WG use cases and motivation at Automotive World Japan and the AGL All Member Meeting in Berlin. | Walt Miner | Upcoming events | Open |
+| 3 | Prepare [Automotive WG slides](files/automotive-wg-new-direction.pdf) for Walt's presentation. | Anton Ivanov | Before presentation | Done |
 
 ## Links
 
 - [Meeting Notes 2026-08-07](Meeting-Notes-2026-08-07)
 - [Automotive use-case presentation](files/2026-07-24/2026-07-24-usecases.pdf)
 - [Spatial-isolation presentation](files/2026-08-07/2026-08-07-spatial-isolation.pdf)
+- [Automotive WG new-direction slides](files/automotive-wg-new-direction.pdf)
 - [ELISA meeting calendar](https://elisa.tech/community/meetings/)
 
 ## Next Meeting
