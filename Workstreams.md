@@ -6,7 +6,7 @@ This page indexes active Automotive Working Group technical topics and project a
 
 | Workstream | Description | Status |
 | --- | --- | --- |
-| [Automotive use cases for LFSCS](Meeting-Notes-2026-08-07) | Define and refine bounded automotive functions that can drive experiments in the horizontal working groups. | Extending one use case with explicit spatial isolation |
+| [Automotive use cases for LFSCS](Meeting-Notes-2026-09-18) | Define and refine bounded automotive functions that can drive experiments in the horizontal working groups. | Formalizing the target architecture and minimal IPC use case |
 
 ## Proposed
 

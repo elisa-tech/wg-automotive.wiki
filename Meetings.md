@@ -6,6 +6,7 @@ This page indexes Automotive Working Group meeting notes. Add the newest meeting
 
 | Date | Page | Purpose | Status |
 | --- | --- | --- | --- |
+| 2026-09-18 | [Meeting Notes 2026-09-18](Meeting-Notes-2026-09-18) | Define a path for Linux as a trusted safety participant in autonomous vehicles | Completed |
 | 2026-09-04 | [Meeting Notes 2026-09-04](Meeting-Notes-2026-09-04) | Align on automotive use cases for Linux safety mechanisms and FFI | Completed |
 | 2026-08-07 | [Meeting Notes 2026-08-07](Meeting-Notes-2026-08-07) | Refine the torque-request safety envelope and analyze kernel interference | Completed |
 | 2026-07-24 | [Meeting Notes 2026-07-24](Meeting-Notes-2026-07-24) | Automotive Use Case Proposal for LFSCS WG | Completed |
