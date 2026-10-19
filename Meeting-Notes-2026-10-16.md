@@ -4,7 +4,7 @@
 - Status: Completed
 - Chair: [Anton Ivanov](https://github.com/antoni-nv)
 - Invited speaker: Vito Magnanimo (NVIDIA), Safety Software Architect
-- Presentation: [PAS8926 and Linux - From pre-existing code to a safety argument](files/2026-10-16/PAS8926_and_Linux_%E2%80%93_From_pre-existing_code_to_a_safety_argument.pdf)
+- Presentation: [PAS8926 and Linux - From pre-existing code to a safety argument](files/2026-10-16/PAS8926_and_Linux_-_From_pre-existing_code_to_a_safety_argument.pdf)
 
 ## Purpose
 
@@ -67,7 +67,7 @@ No new assigned action items were recorded in the supplied material.
 
 ## Links
 
-- [Presentation PDF](files/2026-10-16/PAS8926_and_Linux_%E2%80%93_From_pre-existing_code_to_a_safety_argument.pdf)
+- [Presentation PDF](files/2026-10-16/PAS8926_and_Linux_-_From_pre-existing_code_to_a_safety_argument.pdf)
 - [Meeting Notes 2026-10-02](Meeting-Notes-2026-10-02)
 - [Linux in Autonomous Vehicles session, September 18](Meeting-Notes-2026-09-18)
 - [ELISA meeting calendar](https://elisa.tech/community/meetings/)
