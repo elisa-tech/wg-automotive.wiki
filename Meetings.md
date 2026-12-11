@@ -6,6 +6,7 @@ This page indexes Automotive Working Group meeting notes. Add the newest meeting
 
 | Date | Page | Purpose | Status |
 | --- | --- | --- | --- |
+| 2026-12-11 | [Meeting Notes 2026-12-11](Meeting-Notes-2026-12-11) | Review and agree on torque-request memory integrity safety requirements as the starting point for further work | Completed |
 | 2026-11-13 | [Meeting Notes 2026-11-13](Meeting-Notes-2026-11-13) | Derive memory-management component requirements and scope assumptions | Completed |
 | 2026-10-30 | [Meeting Notes 2026-10-30](Meeting-Notes-2026-10-30) | Continue Linux dependency and interference mapping along one complete use-case path | Scheduled |
 | 2026-10-16 | [Meeting Notes 2026-10-16](Meeting-Notes-2026-10-16) | Special session with Vito Magnanimo on ISO/PAS 8926:2024 and safe integration of Linux into automotive systems | Completed |
